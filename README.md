@@ -2,9 +2,9 @@ https://github.com/user-attachments/assets/db761350-6744-4264-a2a7-7c24dd0733c6
 
 Sketch made with p5.js and GLSL
 
-## aksel deneken
+# aksel deneken
 
-**Creative engineer** · *Creativity is practice, not talent.*
+**Creative engineer** · *Building things the way I haven't seen them built.*
 
 ### Stack
 
