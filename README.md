@@ -1,11 +1,4 @@
-
-
-https://github.com/user-attachments/assets/deb3ff16-ff9b-448a-aa6e-7c0bb52e4883
-
-
-
-
-
+https://github.com/user-attachments/assets/5832a3c8-31bf-4635-b52e-56550e805231
 ## Hi there 👋
 
 <!--
