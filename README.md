@@ -1,18 +1,19 @@
 https://github.com/user-attachments/assets/db761350-6744-4264-a2a7-7c24dd0733c6
 
-## Hi there 👋
+<a href="LINK-AL-SKETCH-EN-VIVO">
+  <img src="ARCHIVO-O-URL-DEL-GIF" width="100%" alt="Generative 3D sketch made with p5.js and GLSL">
+</a>
 
-<!--
-**akseldeneken/akseldeneken** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Aksel Deneken
 
-Here are some ideas to get you started:
+**Creative engineer** · *Creativity is practice, not talent.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+**Languages:** JavaScript, Python, Java, C++, SQL
+**Web:** HTML, CSS, React, Tailwind CSS, Node.js, Vite
+**Creative:** GSAP, p5.js, GLSL and WebGL (learning)
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/akseldeneken) · [Email](mailto:aksel.deneken@gmail.com) · [X](https://x.com/USUARIO-DE-X)
