@@ -1,8 +1,5 @@
 https://github.com/user-attachments/assets/db761350-6744-4264-a2a7-7c24dd0733c6
-
-<a href="LINK-AL-SKETCH-EN-VIVO">
-  <img src="ARCHIVO-O-URL-DEL-GIF" width="100%" alt="Generative 3D sketch made with p5.js and GLSL">
-</a>
+#### Sketch made with p5.js and GLSL
 
 # Aksel Deneken
 
