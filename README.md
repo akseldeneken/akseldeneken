@@ -19,6 +19,6 @@ Sketch made with p5.js and GLSL
 
 ### Find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/akseldeneken)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/aksel-deneken)
 [![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:aksel.deneken@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/USUARIO-DE-X)
+[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/akseldeneken)
